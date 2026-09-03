@@ -158,6 +158,26 @@
     margin-top: 8px;
     display: none;
   }
+  .notice {
+    border-color: var(--brand);
+  }
+  .btn-secondary {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    text-align: center;
+    padding: 12px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--brand);
+    background: transparent;
+    border: 1.5px solid var(--brand);
+    border-radius: 12px;
+    text-decoration: none;
+  }
+  .btn-secondary:active {
+    background: rgba(47, 62, 224, 0.08);
+  }
   footer {
     text-align: center;
     color: var(--muted);
@@ -174,6 +194,12 @@
     <h1>좌석예약 스케줄 변경</h1>
     <p>예약 요일과 후보 좌석을 입력하고 제출하면<br>GitHub 이슈 작성 화면으로 이동합니다</p>
   </header>
+
+  <div class="card notice">
+    <h2>⚠️ 제출 전 GitHub 로그인 확인</h2>
+    <p class="hint">제출 버튼을 누르면 GitHub 이슈 작성 화면으로 이동합니다. <strong>지금 보고 있는 이 브라우저(또는 앱)에 GitHub 로그인이 안 되어 있으면 제출 시 404 오류</strong>가 뜹니다. 홈 화면에 추가한 앱이나 카카오톡 등 인앱 브라우저는 평소 쓰던 브라우저와 로그인이 공유되지 않을 수 있으니, 아래 버튼으로 먼저 로그인 상태를 확인하세요.</p>
+    <a class="btn-secondary" href="https://github.com/login?return_to=%2Fkwy-del%2Fseat-reservation-bot%2Fissues" target="_blank" rel="noopener">GitHub 로그인 하러 가기</a>
+  </div>
 
   <form id="scheduleForm">
     <div class="card">
